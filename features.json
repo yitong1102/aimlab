@@ -1,0 +1,4141 @@
+{
+  "brand": "瞄准实验室",
+  "categories": {
+    "开镜测试": [
+      {
+        "id": "scope-crossing",
+        "name": "五窗口狙击",
+        "mode": "hold",
+        "intro": "目标会随机在窗口中刷出，开镜快速击中目标",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态",
+          "开镜"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-crossing-480.webp",
+        "preview": "/assets/project-previews/scope-crossing.png"
+      },
+      {
+        "id": "scope-micro",
+        "name": "狙击微调",
+        "mode": "micro",
+        "intro": "开镜微调到附近的小目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-micro-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-micro.webp"
+      },
+      {
+        "id": "scope-flick",
+        "name": "狙击甩枪",
+        "mode": "reflex",
+        "intro": "开镜甩到随机出现的目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-flick.webp"
+      },
+      {
+        "id": "scope-quickscope",
+        "name": "瞬狙训练",
+        "mode": "hold",
+        "intro": "移动中开镜一枪打掉目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-quickscope-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-quickscope.webp"
+      },
+      {
+        "id": "scope-hold",
+        "name": "狙击架枪",
+        "mode": "hold",
+        "intro": "开镜守住掩体打横拉出来的目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold.webp"
+      }
+    ],
+    "定位与反应": [
+      {
+        "id": "grid-flick-micro-standard",
+        "name": "定点拉枪（微调）",
+        "mode": "grid-flick-micro",
+        "intro": "小目标在固定位置刷新，重点训练微调能力",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-micro-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-micro-standard.png"
+      },
+      {
+        "id": "headline-moving-standard",
+        "name": "移动头线",
+        "mode": "headline-moving",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-moving-standard-480.webp",
+        "preview": "/assets/project-previews/headline-moving-standard.png"
+      },
+      {
+        "id": "headline-360-moving-standard",
+        "name": "360度移动头线",
+        "mode": "headline-360-moving",
+        "intro": "转身找到360°横移的目标并射击",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-moving-standard-480.webp",
+        "preview": "/assets/project-previews/headline-360-moving-standard.png"
+      },
+      {
+        "id": "scalp-click-standard",
+        "name": "头皮颗秒",
+        "mode": "scalp-click",
+        "intro": "精准命中矮墙后只露出小半个头的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scalp-click-standard-480.webp",
+        "preview": "/assets/project-previews/scalp-click-standard.png"
+      },
+      {
+        "id": "headline-360-standard",
+        "name": "360度头线",
+        "mode": "headline-360",
+        "intro": "转身找到360°横移的目标并射击",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-standard-480.webp",
+        "preview": "/assets/project-previews/headline-360-standard.png"
+      },
+      {
+        "id": "slope-placement-standard",
+        "name": "斜坡定位",
+        "mode": "slope-placement",
+        "intro": "射击在高低斜坡上移动的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/slope-placement-standard-480.webp",
+        "preview": "/assets/project-previews/slope-placement-standard.png"
+      },
+      {
+        "id": "grid-flick-standard",
+        "name": "定点拉枪",
+        "mode": "grid-flick",
+        "intro": "经典项目，在九宫格顶点之间快速射击三个目标",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-standard.png"
+      },
+      {
+        "id": "headline-standard",
+        "name": "头线训练",
+        "mode": "headline",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-standard-480.webp",
+        "preview": "/assets/project-previews/headline-standard.png"
+      },
+      {
+        "id": "four-standard",
+        "name": "四目标",
+        "mode": "four",
+        "intro": "四个目标随机位置刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/four-standard-480.webp",
+        "preview": "/assets/project-previews/four-standard.png"
+      },
+      {
+        "id": "four-dynamic-standard",
+        "name": "四目标（动态）",
+        "mode": "four-dynamic",
+        "intro": "四个目标随机位置刷新，并小幅运动",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/four-dynamic-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/four-dynamic-standard.webp"
+      },
+      {
+        "id": "cover-burst-standard",
+        "name": "掩体四散",
+        "mode": "cover-burst",
+        "intro": "打掉从十二边形掩体后四散飞出的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/cover-burst-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/cover-burst-standard.webp"
+      },
+      {
+        "id": "three-standard",
+        "name": "三目标",
+        "mode": "three",
+        "intro": "三个小目标随机位置刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/three-standard-480.webp",
+        "preview": "/assets/project-previews/three-standard.png"
+      },
+      {
+        "id": "micro-standard",
+        "name": "单球连击",
+        "mode": "micro",
+        "intro": "场上只会出现一个小球，消灭后立刻刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-standard-480.webp",
+        "preview": "/assets/project-previews/micro-standard.png"
+      },
+      {
+        "id": "reflex-standard",
+        "name": "反应单球",
+        "mode": "reflex",
+        "intro": "场上只会出现一个小球，消灭后随机刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/reflex-standard-480.webp",
+        "preview": "/assets/project-previews/reflex-standard.png"
+      },
+      {
+        "id": "micro-adjust-standard",
+        "name": "微调训练",
+        "mode": "micro-adjust",
+        "intro": "场上总会存在三个左右横移的小球",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-standard-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-standard.png"
+      },
+      {
+        "id": "wall-two-standard",
+        "name": "双目标定位",
+        "mode": "wall-two",
+        "intro": "在两个小球之间来回定位。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/wall-two-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/wall-two-standard.webp"
+      },
+      {
+        "id": "wall-six-standard",
+        "name": "六目标",
+        "mode": "wall-six",
+        "intro": "依次打掉墙上的六个小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/wall-six-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/wall-six-standard.webp"
+      },
+      {
+        "id": "wall-six-dynamic-standard",
+        "name": "六目标（动态）",
+        "mode": "wall-six-dynamic",
+        "intro": "依次打掉六个不规则晃动的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/wall-six-dynamic-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/wall-six-dynamic-standard.webp"
+      },
+      {
+        "id": "fixed-return-standard",
+        "name": "定点往返",
+        "mode": "fixed-return",
+        "intro": "目标在中心和随机位置之间交替出现。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/fixed-return-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/fixed-return-standard.webp"
+      },
+      {
+        "id": "precision-click-standard",
+        "name": "三目标（微调）",
+        "mode": "precision-click",
+        "intro": "打三个挨得很近的小目标。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-click-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-click-standard.webp"
+      },
+      {
+        "id": "precision-correct-standard",
+        "name": "反应单球（微调）",
+        "mode": "precision-correct",
+        "intro": "小目标随机出现后一枪打中。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-correct-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-correct-standard.webp"
+      },
+      {
+        "id": "lab-burst-flick",
+        "name": "散射定位",
+        "mode": "lab-burst-flick",
+        "intro": "打中小球后看清方向，第二枪击碎。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-burst-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-burst-flick.webp"
+      },
+      {
+        "id": "lab-skeet-arc",
+        "name": "抛靶点射",
+        "mode": "lab-skeet-arc",
+        "intro": "打掉靶窗里抛出的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-skeet-arc-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-skeet-arc.webp"
+      },
+      {
+        "id": "lab-bounce-half",
+        "name": "弹跳定位",
+        "mode": "lab-bounce-half",
+        "intro": "打掉前方半圈内横移弹跳的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-bounce-half-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-bounce-half.webp"
+      },
+      {
+        "id": "lab-wall-skeet",
+        "name": "对向抛靶",
+        "mode": "lab-wall-skeet",
+        "intro": "打掉从墙后飞过开口的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-wall-skeet-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-wall-skeet.webp"
+      }
+    ],
+    "急停练习": [
+      {
+        "id": "headline-moving-counter",
+        "name": "移动头线（急停）",
+        "mode": "headline-moving",
+        "intro": "目标高度恒定，模拟人物左右快速移动，玩家需要急停",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-moving-counter-480.webp",
+        "preview": "/assets/project-previews/headline-moving-counter.png"
+      },
+      {
+        "id": "headline-360-moving-counter",
+        "name": "360度移动头线（急停）",
+        "mode": "headline-360-moving",
+        "intro": "转身找到360°横移的目标，急停后射击",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-moving-counter-480.webp",
+        "preview": "/assets/project-previews/headline-360-moving-counter.png"
+      },
+      {
+        "id": "slope-placement-counter",
+        "name": "斜坡定位（急停）",
+        "mode": "slope-placement",
+        "intro": "急停后射击在高低斜坡移动的机器人",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/slope-placement-counter-480.webp",
+        "preview": "/assets/project-previews/slope-placement-counter.png"
+      },
+      {
+        "id": "headline-360-counter",
+        "name": "360度头线（急停）",
+        "mode": "headline-360",
+        "intro": "转身快速寻找目标，急停后射击",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-counter-480.webp",
+        "preview": "/assets/project-previews/headline-360-counter.png"
+      },
+      {
+        "id": "four-counter",
+        "name": "头线训练（急停）",
+        "mode": "four",
+        "intro": "急停后打头线高度的目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/four-counter-480.webp",
+        "preview": "/assets/project-previews/four-counter.png"
+      },
+      {
+        "id": "track-counter",
+        "name": "摆射训练",
+        "mode": "track",
+        "intro": "急停后打正前方摆射的人形目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-counter-480.webp",
+        "preview": "/assets/project-previews/track-counter.png"
+      },
+      {
+        "id": "three-counter",
+        "name": "三目标（急停）",
+        "mode": "three",
+        "intro": "急停后在大范围里打三个小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/three-counter-480.webp",
+        "preview": "/assets/project-previews/three-counter.png"
+      },
+      {
+        "id": "micro-counter",
+        "name": "单球连击（急停）",
+        "mode": "micro",
+        "intro": "急停后打不断换位置的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-counter-480.webp",
+        "preview": "/assets/project-previews/micro-counter.png"
+      },
+      {
+        "id": "reflex-counter",
+        "name": "反应单球（急停）",
+        "mode": "reflex",
+        "intro": "急停后打随机出现的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/reflex-counter-480.webp",
+        "preview": "/assets/project-previews/reflex-counter.png"
+      },
+      {
+        "id": "micro-adjust-counter",
+        "name": "微调训练（急停）",
+        "mode": "micro-adjust",
+        "intro": "急停后打近处左右微移的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-counter-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-counter.png"
+      },
+      {
+        "id": "center-pull-counter",
+        "name": "中心拉枪（急停）",
+        "mode": "center-pull",
+        "intro": "急停后打从中间两侧拉出的目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/center-pull-counter-480.webp",
+        "preview": "/assets/project-previews/center-pull-counter.png"
+      },
+      {
+        "id": "peek-counter",
+        "name": "大拉急停",
+        "mode": "peek",
+        "intro": "左右交替出掩体急停后开枪。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "急停",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/peek-counter-480.webp",
+        "preview": "/assets/mstop/project-previews/peek-counter.webp"
+      }
+    ],
+    "持续跟枪": [
+      {
+        "id": "omni-track-standard",
+        "name": "全向跟枪",
+        "mode": "omni-track",
+        "intro": "跟住向各个方向移动的小球",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/omni-track-standard-480.webp",
+        "preview": "/assets/project-previews/omni-track-standard.png"
+      },
+      {
+        "id": "falling-track-standard",
+        "name": "下坠跟枪",
+        "mode": "falling-track",
+        "intro": "跟住沿抛物线起落的小球",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/falling-track-standard-480.webp",
+        "preview": "/assets/project-previews/falling-track-standard.png"
+      },
+      {
+        "id": "track-standard",
+        "name": "人物跟枪",
+        "mode": "track",
+        "intro": "按住左键跟住左右急停的人形目标，头部双倍得分",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-standard-480.webp",
+        "preview": "/assets/project-previews/track-standard.png"
+      },
+      {
+        "id": "target-switch-standard",
+        "name": "转火训练",
+        "mode": "target-switch",
+        "intro": "打倒一个目标后马上换下一个。",
+        "category": "持续跟枪",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/target-switch-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/target-switch-standard.webp"
+      },
+      {
+        "id": "fast-strafe-standard",
+        "name": "疾变跟枪",
+        "mode": "fast-strafe",
+        "intro": "跟住在楼梯上下快速变向的机器人。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/fast-strafe-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/fast-strafe-standard.webp"
+      },
+      {
+        "id": "precision-track-standard",
+        "name": "微调跟枪",
+        "mode": "precision-track",
+        "intro": "按住左键跟住快速变向的小目标。",
+        "category": "持续跟枪",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-track-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-track-standard.webp"
+      },
+      {
+        "id": "octane-track-standard",
+        "name": "动力跟枪",
+        "mode": "octane-track",
+        "intro": "跟住贴身绕圈连跳的目标。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/octane-track-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/octane-track-standard.webp"
+      },
+      {
+        "id": "lab-tight-strafe",
+        "name": "近身变向",
+        "mode": "lab-tight-strafe",
+        "intro": "跟住近处小幅急变的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-tight-strafe-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-tight-strafe.webp"
+      },
+      {
+        "id": "lab-needle-long",
+        "name": "精准跟枪",
+        "mode": "lab-needle-long",
+        "intro": "跟住远处横移的细柱，持续命中把它打碎。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-needle-long-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-needle-long.webp"
+      },
+      {
+        "id": "lab-close-strafe",
+        "name": "近身长摆",
+        "mode": "lab-close-strafe",
+        "intro": "跟住贴身大幅横摆的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-close-strafe-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-close-strafe.webp"
+      },
+      {
+        "id": "lab-far-sway",
+        "name": "中距变向",
+        "mode": "lab-far-sway",
+        "intro": "跟住远处快速往返的高柱，持续命中把它打碎。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-far-sway-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-far-sway.webp"
+      },
+      {
+        "id": "lab-regen-cluster",
+        "name": "精准连续跟枪",
+        "mode": "lab-regen-cluster",
+        "intro": "持续命中击碎小球，停火太久血会恢复。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-regen-cluster-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-regen-cluster.webp"
+      },
+      {
+        "id": "lab-switch-hunt",
+        "name": "转火歼灭",
+        "mode": "lab-switch-hunt",
+        "intro": "依次击杀前方走动的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-switch-hunt-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-switch-hunt.webp"
+      }
+    ],
+    "架枪与拉枪": [
+      {
+        "id": "hold-standard",
+        "name": "架枪训练",
+        "mode": "hold",
+        "intro": "守住掩体边缘打横拉出来的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-standard-480.webp",
+        "preview": "/assets/project-previews/hold-standard.png"
+      },
+      {
+        "id": "center-pull-standard",
+        "name": "中心拉枪",
+        "mode": "center-pull",
+        "intro": "从中间起枪打两侧拉出的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/center-pull-standard-480.webp",
+        "preview": "/assets/project-previews/center-pull-standard.png"
+      },
+      {
+        "id": "iso-attack-standard",
+        "name": "壹决大招·主动抓人",
+        "mode": "iso-attack",
+        "intro": "主动拉出掩体抓人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "动态",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/iso-attack-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/iso-attack-standard.webp"
+      },
+      {
+        "id": "iso-defend-standard",
+        "name": "壹决大招·被动应战",
+        "mode": "iso-defend",
+        "intro": "守在掩体后迎战拉出来的敌人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "动态",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/iso-defend-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/iso-defend-standard.webp"
+      },
+      {
+        "id": "hold-point-standard",
+        "name": "守点练习",
+        "mode": "hold-point",
+        "intro": "守住拱门打从烟里冲出的敌人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "动态",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-point-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/hold-point-standard.webp"
+      },
+      {
+        "id": "step-peek-standard",
+        "name": "立体拉枪",
+        "mode": "step-peek",
+        "intro": "打从墙后大拉、双拉出来的高低两层机器人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/step-peek-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/step-peek-standard.webp"
+      },
+      {
+        "id": "hold-angle-standard",
+        "name": "架枪测试（无畏契约）",
+        "mode": "hold-angle",
+        "intro": "守住门框两侧，打倒横穿的机器人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-angle-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/hold-angle-standard.webp"
+      },
+      {
+        "id": "scope-hold-angle",
+        "name": "架枪测试（无畏契约·狙击）",
+        "mode": "hold-angle",
+        "intro": "开镜守住门框两侧，打倒横穿的机器人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-angle-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold-angle.webp"
+      }
+    ],
+    "APEX 专项": [
+      {
+        "id": "apex-armor-swap",
+        "name": "APEX 换甲训练",
+        "mode": "track",
+        "intro": "击倒机器人后开箱换甲。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "身法"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-armor-swap-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-armor-swap.webp"
+      },
+      {
+        "id": "apex-recoil",
+        "name": "APEX 压枪训练",
+        "mode": "track",
+        "intro": "选一把枪对墙连射压住后坐力。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-recoil-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-recoil.webp"
+      },
+      {
+        "id": "apex-zipline",
+        "name": "绳索跟枪",
+        "mode": "track",
+        "intro": "跟住沿绳索滑行的目标。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-zipline-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-zipline.webp"
+      },
+      {
+        "id": "apex-close",
+        "name": "近身跟枪",
+        "mode": "track",
+        "intro": "用 R-99 打倒贴身绕圈的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-close-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-close.webp"
+      },
+      {
+        "id": "apex-shotgun-close",
+        "name": "霰弹近战",
+        "mode": "track",
+        "intro": "用 EVA-8 打倒前方近处站着的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "反应"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-shotgun-close-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-shotgun-close.webp"
+      },
+      {
+        "id": "apex-shotgun-flick",
+        "name": "近战甩枪",
+        "mode": "track",
+        "intro": "用和平捍卫者打倒前方近处横移的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-shotgun-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-shotgun-flick.webp"
+      },
+      {
+        "id": "apex-platform-hold",
+        "name": "APEX 架枪训练",
+        "mode": "track",
+        "intro": "站在平台上，打倒对面平台上横穿的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-platform-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-platform-hold.webp"
+      },
+      {
+        "id": "apex-skydive-track",
+        "name": "空摘训练",
+        "mode": "track",
+        "intro": "打倒坐跳伞塔升空、跳伞滑翔的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-skydive-track-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-skydive-track.webp"
+      }
+    ],
+    "注意力": [
+      {
+        "id": "grid",
+        "name": "数字专注",
+        "mode": "grid",
+        "intro": "从 00 到 99 按顺序打数字格。",
+        "category": "注意力",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-480.webp",
+        "preview": "/assets/mstop/project-previews/grid.webp"
+      }
+    ]
+  },
+  "games": {
+    "无畏契约": [
+      {
+        "id": "scope-crossing",
+        "name": "五窗口狙击",
+        "mode": "hold",
+        "intro": "目标会随机在窗口中刷出，开镜快速击中目标",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态",
+          "开镜"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-crossing-480.webp",
+        "preview": "/assets/project-previews/scope-crossing.png"
+      },
+      {
+        "id": "grid-flick-micro-standard",
+        "name": "定点拉枪（微调）",
+        "mode": "grid-flick-micro",
+        "intro": "小目标在固定位置刷新，重点训练微调能力",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-micro-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-micro-standard.png"
+      },
+      {
+        "id": "headline-moving-standard",
+        "name": "移动头线",
+        "mode": "headline-moving",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-moving-standard-480.webp",
+        "preview": "/assets/project-previews/headline-moving-standard.png"
+      },
+      {
+        "id": "headline-moving-counter",
+        "name": "移动头线（急停）",
+        "mode": "headline-moving",
+        "intro": "目标高度恒定，模拟人物左右快速移动，玩家需要急停",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-moving-counter-480.webp",
+        "preview": "/assets/project-previews/headline-moving-counter.png"
+      },
+      {
+        "id": "headline-360-moving-standard",
+        "name": "360度移动头线",
+        "mode": "headline-360-moving",
+        "intro": "转身找到360°横移的目标并射击",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-moving-standard-480.webp",
+        "preview": "/assets/project-previews/headline-360-moving-standard.png"
+      },
+      {
+        "id": "headline-360-moving-counter",
+        "name": "360度移动头线（急停）",
+        "mode": "headline-360-moving",
+        "intro": "转身找到360°横移的目标，急停后射击",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-moving-counter-480.webp",
+        "preview": "/assets/project-previews/headline-360-moving-counter.png"
+      },
+      {
+        "id": "scalp-click-standard",
+        "name": "头皮颗秒",
+        "mode": "scalp-click",
+        "intro": "精准命中矮墙后只露出小半个头的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scalp-click-standard-480.webp",
+        "preview": "/assets/project-previews/scalp-click-standard.png"
+      },
+      {
+        "id": "headline-360-standard",
+        "name": "360度头线",
+        "mode": "headline-360",
+        "intro": "转身找到360°横移的目标并射击",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-standard-480.webp",
+        "preview": "/assets/project-previews/headline-360-standard.png"
+      },
+      {
+        "id": "slope-placement-standard",
+        "name": "斜坡定位",
+        "mode": "slope-placement",
+        "intro": "射击在高低斜坡上移动的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/slope-placement-standard-480.webp",
+        "preview": "/assets/project-previews/slope-placement-standard.png"
+      },
+      {
+        "id": "slope-placement-counter",
+        "name": "斜坡定位（急停）",
+        "mode": "slope-placement",
+        "intro": "急停后射击在高低斜坡移动的机器人",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/slope-placement-counter-480.webp",
+        "preview": "/assets/project-previews/slope-placement-counter.png"
+      },
+      {
+        "id": "headline-360-counter",
+        "name": "360度头线（急停）",
+        "mode": "headline-360",
+        "intro": "转身快速寻找目标，急停后射击",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-counter-480.webp",
+        "preview": "/assets/project-previews/headline-360-counter.png"
+      },
+      {
+        "id": "headline-standard",
+        "name": "头线训练",
+        "mode": "headline",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-standard-480.webp",
+        "preview": "/assets/project-previews/headline-standard.png"
+      },
+      {
+        "id": "micro-adjust-standard",
+        "name": "微调训练",
+        "mode": "micro-adjust",
+        "intro": "场上总会存在三个左右横移的小球",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-standard-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-standard.png"
+      },
+      {
+        "id": "hold-standard",
+        "name": "架枪训练",
+        "mode": "hold",
+        "intro": "守住掩体边缘打横拉出来的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-standard-480.webp",
+        "preview": "/assets/project-previews/hold-standard.png"
+      },
+      {
+        "id": "center-pull-standard",
+        "name": "中心拉枪",
+        "mode": "center-pull",
+        "intro": "从中间起枪打两侧拉出的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/center-pull-standard-480.webp",
+        "preview": "/assets/project-previews/center-pull-standard.png"
+      },
+      {
+        "id": "four-counter",
+        "name": "头线训练（急停）",
+        "mode": "four",
+        "intro": "急停后打头线高度的目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/four-counter-480.webp",
+        "preview": "/assets/project-previews/four-counter.png"
+      },
+      {
+        "id": "track-counter",
+        "name": "摆射训练",
+        "mode": "track",
+        "intro": "急停后打正前方摆射的人形目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-counter-480.webp",
+        "preview": "/assets/project-previews/track-counter.png"
+      },
+      {
+        "id": "three-counter",
+        "name": "三目标（急停）",
+        "mode": "three",
+        "intro": "急停后在大范围里打三个小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/three-counter-480.webp",
+        "preview": "/assets/project-previews/three-counter.png"
+      },
+      {
+        "id": "micro-counter",
+        "name": "单球连击（急停）",
+        "mode": "micro",
+        "intro": "急停后打不断换位置的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-counter-480.webp",
+        "preview": "/assets/project-previews/micro-counter.png"
+      },
+      {
+        "id": "reflex-counter",
+        "name": "反应单球（急停）",
+        "mode": "reflex",
+        "intro": "急停后打随机出现的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/reflex-counter-480.webp",
+        "preview": "/assets/project-previews/reflex-counter.png"
+      },
+      {
+        "id": "micro-adjust-counter",
+        "name": "微调训练（急停）",
+        "mode": "micro-adjust",
+        "intro": "急停后打近处左右微移的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-counter-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-counter.png"
+      },
+      {
+        "id": "center-pull-counter",
+        "name": "中心拉枪（急停）",
+        "mode": "center-pull",
+        "intro": "急停后打从中间两侧拉出的目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/center-pull-counter-480.webp",
+        "preview": "/assets/project-previews/center-pull-counter.png"
+      },
+      {
+        "id": "precision-click-standard",
+        "name": "三目标（微调）",
+        "mode": "precision-click",
+        "intro": "打三个挨得很近的小目标。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-click-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-click-standard.webp"
+      },
+      {
+        "id": "precision-correct-standard",
+        "name": "反应单球（微调）",
+        "mode": "precision-correct",
+        "intro": "小目标随机出现后一枪打中。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-correct-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-correct-standard.webp"
+      },
+      {
+        "id": "peek-counter",
+        "name": "大拉急停",
+        "mode": "peek",
+        "intro": "左右交替出掩体急停后开枪。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "急停",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/peek-counter-480.webp",
+        "preview": "/assets/mstop/project-previews/peek-counter.webp"
+      },
+      {
+        "id": "iso-attack-standard",
+        "name": "壹决大招·主动抓人",
+        "mode": "iso-attack",
+        "intro": "主动拉出掩体抓人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "动态",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/iso-attack-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/iso-attack-standard.webp"
+      },
+      {
+        "id": "iso-defend-standard",
+        "name": "壹决大招·被动应战",
+        "mode": "iso-defend",
+        "intro": "守在掩体后迎战拉出来的敌人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "动态",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/iso-defend-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/iso-defend-standard.webp"
+      },
+      {
+        "id": "scope-micro",
+        "name": "狙击微调",
+        "mode": "micro",
+        "intro": "开镜微调到附近的小目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-micro-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-micro.webp"
+      },
+      {
+        "id": "hold-point-standard",
+        "name": "守点练习",
+        "mode": "hold-point",
+        "intro": "守住拱门打从烟里冲出的敌人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "动态",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-point-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/hold-point-standard.webp"
+      },
+      {
+        "id": "scope-flick",
+        "name": "狙击甩枪",
+        "mode": "reflex",
+        "intro": "开镜甩到随机出现的目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-flick.webp"
+      },
+      {
+        "id": "scope-quickscope",
+        "name": "瞬狙训练",
+        "mode": "hold",
+        "intro": "移动中开镜一枪打掉目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-quickscope-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-quickscope.webp"
+      },
+      {
+        "id": "scope-hold",
+        "name": "狙击架枪",
+        "mode": "hold",
+        "intro": "开镜守住掩体打横拉出来的目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold.webp"
+      },
+      {
+        "id": "step-peek-standard",
+        "name": "立体拉枪",
+        "mode": "step-peek",
+        "intro": "打从墙后大拉、双拉出来的高低两层机器人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/step-peek-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/step-peek-standard.webp"
+      },
+      {
+        "id": "hold-angle-standard",
+        "name": "架枪测试（无畏契约）",
+        "mode": "hold-angle",
+        "intro": "守住门框两侧，打倒横穿的机器人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-angle-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/hold-angle-standard.webp"
+      },
+      {
+        "id": "scope-hold-angle",
+        "name": "架枪测试（无畏契约·狙击）",
+        "mode": "hold-angle",
+        "intro": "开镜守住门框两侧，打倒横穿的机器人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-angle-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold-angle.webp"
+      }
+    ],
+    "CS2": [
+      {
+        "id": "grid-flick-micro-standard",
+        "name": "定点拉枪（微调）",
+        "mode": "grid-flick-micro",
+        "intro": "小目标在固定位置刷新，重点训练微调能力",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-micro-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-micro-standard.png"
+      },
+      {
+        "id": "headline-moving-standard",
+        "name": "移动头线",
+        "mode": "headline-moving",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-moving-standard-480.webp",
+        "preview": "/assets/project-previews/headline-moving-standard.png"
+      },
+      {
+        "id": "headline-moving-counter",
+        "name": "移动头线（急停）",
+        "mode": "headline-moving",
+        "intro": "目标高度恒定，模拟人物左右快速移动，玩家需要急停",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-moving-counter-480.webp",
+        "preview": "/assets/project-previews/headline-moving-counter.png"
+      },
+      {
+        "id": "headline-360-moving-standard",
+        "name": "360度移动头线",
+        "mode": "headline-360-moving",
+        "intro": "转身找到360°横移的目标并射击",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-moving-standard-480.webp",
+        "preview": "/assets/project-previews/headline-360-moving-standard.png"
+      },
+      {
+        "id": "headline-360-moving-counter",
+        "name": "360度移动头线（急停）",
+        "mode": "headline-360-moving",
+        "intro": "转身找到360°横移的目标，急停后射击",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-moving-counter-480.webp",
+        "preview": "/assets/project-previews/headline-360-moving-counter.png"
+      },
+      {
+        "id": "scalp-click-standard",
+        "name": "头皮颗秒",
+        "mode": "scalp-click",
+        "intro": "精准命中矮墙后只露出小半个头的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scalp-click-standard-480.webp",
+        "preview": "/assets/project-previews/scalp-click-standard.png"
+      },
+      {
+        "id": "headline-360-standard",
+        "name": "360度头线",
+        "mode": "headline-360",
+        "intro": "转身找到360°横移的目标并射击",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-standard-480.webp",
+        "preview": "/assets/project-previews/headline-360-standard.png"
+      },
+      {
+        "id": "slope-placement-standard",
+        "name": "斜坡定位",
+        "mode": "slope-placement",
+        "intro": "射击在高低斜坡上移动的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/slope-placement-standard-480.webp",
+        "preview": "/assets/project-previews/slope-placement-standard.png"
+      },
+      {
+        "id": "slope-placement-counter",
+        "name": "斜坡定位（急停）",
+        "mode": "slope-placement",
+        "intro": "急停后射击在高低斜坡移动的机器人",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/slope-placement-counter-480.webp",
+        "preview": "/assets/project-previews/slope-placement-counter.png"
+      },
+      {
+        "id": "headline-360-counter",
+        "name": "360度头线（急停）",
+        "mode": "headline-360",
+        "intro": "转身快速寻找目标，急停后射击",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-counter-480.webp",
+        "preview": "/assets/project-previews/headline-360-counter.png"
+      },
+      {
+        "id": "headline-standard",
+        "name": "头线训练",
+        "mode": "headline",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-standard-480.webp",
+        "preview": "/assets/project-previews/headline-standard.png"
+      },
+      {
+        "id": "micro-adjust-standard",
+        "name": "微调训练",
+        "mode": "micro-adjust",
+        "intro": "场上总会存在三个左右横移的小球",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-standard-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-standard.png"
+      },
+      {
+        "id": "hold-standard",
+        "name": "架枪训练",
+        "mode": "hold",
+        "intro": "守住掩体边缘打横拉出来的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-standard-480.webp",
+        "preview": "/assets/project-previews/hold-standard.png"
+      },
+      {
+        "id": "center-pull-standard",
+        "name": "中心拉枪",
+        "mode": "center-pull",
+        "intro": "从中间起枪打两侧拉出的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/center-pull-standard-480.webp",
+        "preview": "/assets/project-previews/center-pull-standard.png"
+      },
+      {
+        "id": "four-counter",
+        "name": "头线训练（急停）",
+        "mode": "four",
+        "intro": "急停后打头线高度的目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/four-counter-480.webp",
+        "preview": "/assets/project-previews/four-counter.png"
+      },
+      {
+        "id": "track-counter",
+        "name": "摆射训练",
+        "mode": "track",
+        "intro": "急停后打正前方摆射的人形目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-counter-480.webp",
+        "preview": "/assets/project-previews/track-counter.png"
+      },
+      {
+        "id": "three-counter",
+        "name": "三目标（急停）",
+        "mode": "three",
+        "intro": "急停后在大范围里打三个小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/three-counter-480.webp",
+        "preview": "/assets/project-previews/three-counter.png"
+      },
+      {
+        "id": "micro-counter",
+        "name": "单球连击（急停）",
+        "mode": "micro",
+        "intro": "急停后打不断换位置的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-counter-480.webp",
+        "preview": "/assets/project-previews/micro-counter.png"
+      },
+      {
+        "id": "reflex-counter",
+        "name": "反应单球（急停）",
+        "mode": "reflex",
+        "intro": "急停后打随机出现的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/reflex-counter-480.webp",
+        "preview": "/assets/project-previews/reflex-counter.png"
+      },
+      {
+        "id": "micro-adjust-counter",
+        "name": "微调训练（急停）",
+        "mode": "micro-adjust",
+        "intro": "急停后打近处左右微移的小球。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-counter-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-counter.png"
+      },
+      {
+        "id": "center-pull-counter",
+        "name": "中心拉枪（急停）",
+        "mode": "center-pull",
+        "intro": "急停后打从中间两侧拉出的目标。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态",
+          "急停"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/center-pull-counter-480.webp",
+        "preview": "/assets/project-previews/center-pull-counter.png"
+      },
+      {
+        "id": "precision-click-standard",
+        "name": "三目标（微调）",
+        "mode": "precision-click",
+        "intro": "打三个挨得很近的小目标。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-click-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-click-standard.webp"
+      },
+      {
+        "id": "precision-correct-standard",
+        "name": "反应单球（微调）",
+        "mode": "precision-correct",
+        "intro": "小目标随机出现后一枪打中。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-correct-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-correct-standard.webp"
+      },
+      {
+        "id": "peek-counter",
+        "name": "大拉急停",
+        "mode": "peek",
+        "intro": "左右交替出掩体急停后开枪。",
+        "category": "急停练习",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "急停",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/peek-counter-480.webp",
+        "preview": "/assets/mstop/project-previews/peek-counter.webp"
+      },
+      {
+        "id": "scope-micro",
+        "name": "狙击微调",
+        "mode": "micro",
+        "intro": "开镜微调到附近的小目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-micro-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-micro.webp"
+      },
+      {
+        "id": "scope-flick",
+        "name": "狙击甩枪",
+        "mode": "reflex",
+        "intro": "开镜甩到随机出现的目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-flick.webp"
+      },
+      {
+        "id": "scope-quickscope",
+        "name": "瞬狙训练",
+        "mode": "hold",
+        "intro": "移动中开镜一枪打掉目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-quickscope-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-quickscope.webp"
+      },
+      {
+        "id": "scope-hold",
+        "name": "狙击架枪",
+        "mode": "hold",
+        "intro": "开镜守住掩体打横拉出来的目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold.webp"
+      },
+      {
+        "id": "step-peek-standard",
+        "name": "立体拉枪",
+        "mode": "step-peek",
+        "intro": "打从墙后大拉、双拉出来的高低两层机器人。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/step-peek-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/step-peek-standard.webp"
+      }
+    ],
+    "守望先锋2": [
+      {
+        "id": "grid-flick-micro-standard",
+        "name": "定点拉枪（微调）",
+        "mode": "grid-flick-micro",
+        "intro": "小目标在固定位置刷新，重点训练微调能力",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-micro-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-micro-standard.png"
+      },
+      {
+        "id": "omni-track-standard",
+        "name": "全向跟枪",
+        "mode": "omni-track",
+        "intro": "跟住向各个方向移动的小球",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/omni-track-standard-480.webp",
+        "preview": "/assets/project-previews/omni-track-standard.png"
+      },
+      {
+        "id": "falling-track-standard",
+        "name": "下坠跟枪",
+        "mode": "falling-track",
+        "intro": "跟住沿抛物线起落的小球",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/falling-track-standard-480.webp",
+        "preview": "/assets/project-previews/falling-track-standard.png"
+      },
+      {
+        "id": "track-standard",
+        "name": "人物跟枪",
+        "mode": "track",
+        "intro": "按住左键跟住左右急停的人形目标，头部双倍得分",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-standard-480.webp",
+        "preview": "/assets/project-previews/track-standard.png"
+      },
+      {
+        "id": "micro-adjust-standard",
+        "name": "微调训练",
+        "mode": "micro-adjust",
+        "intro": "场上总会存在三个左右横移的小球",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-standard-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-standard.png"
+      },
+      {
+        "id": "precision-click-standard",
+        "name": "三目标（微调）",
+        "mode": "precision-click",
+        "intro": "打三个挨得很近的小目标。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-click-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-click-standard.webp"
+      },
+      {
+        "id": "precision-correct-standard",
+        "name": "反应单球（微调）",
+        "mode": "precision-correct",
+        "intro": "小目标随机出现后一枪打中。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-correct-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-correct-standard.webp"
+      },
+      {
+        "id": "fast-strafe-standard",
+        "name": "疾变跟枪",
+        "mode": "fast-strafe",
+        "intro": "跟住在楼梯上下快速变向的机器人。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/fast-strafe-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/fast-strafe-standard.webp"
+      },
+      {
+        "id": "scope-micro",
+        "name": "狙击微调",
+        "mode": "micro",
+        "intro": "开镜微调到附近的小目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-micro-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-micro.webp"
+      },
+      {
+        "id": "scope-flick",
+        "name": "狙击甩枪",
+        "mode": "reflex",
+        "intro": "开镜甩到随机出现的目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-flick.webp"
+      },
+      {
+        "id": "scope-quickscope",
+        "name": "瞬狙训练",
+        "mode": "hold",
+        "intro": "移动中开镜一枪打掉目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-quickscope-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-quickscope.webp"
+      },
+      {
+        "id": "scope-hold",
+        "name": "狙击架枪",
+        "mode": "hold",
+        "intro": "开镜守住掩体打横拉出来的目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold.webp"
+      },
+      {
+        "id": "lab-tight-strafe",
+        "name": "近身变向",
+        "mode": "lab-tight-strafe",
+        "intro": "跟住近处小幅急变的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-tight-strafe-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-tight-strafe.webp"
+      },
+      {
+        "id": "lab-close-strafe",
+        "name": "近身长摆",
+        "mode": "lab-close-strafe",
+        "intro": "跟住贴身大幅横摆的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-close-strafe-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-close-strafe.webp"
+      },
+      {
+        "id": "lab-regen-cluster",
+        "name": "精准连续跟枪",
+        "mode": "lab-regen-cluster",
+        "intro": "持续命中击碎小球，停火太久血会恢复。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-regen-cluster-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-regen-cluster.webp"
+      },
+      {
+        "id": "lab-switch-hunt",
+        "name": "转火歼灭",
+        "mode": "lab-switch-hunt",
+        "intro": "依次击杀前方走动的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-switch-hunt-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-switch-hunt.webp"
+      }
+    ],
+    "三角洲行动": [
+      {
+        "id": "grid-flick-micro-standard",
+        "name": "定点拉枪（微调）",
+        "mode": "grid-flick-micro",
+        "intro": "小目标在固定位置刷新，重点训练微调能力",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-micro-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-micro-standard.png"
+      },
+      {
+        "id": "headline-moving-standard",
+        "name": "移动头线",
+        "mode": "headline-moving",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-moving-standard-480.webp",
+        "preview": "/assets/project-previews/headline-moving-standard.png"
+      },
+      {
+        "id": "scalp-click-standard",
+        "name": "头皮颗秒",
+        "mode": "scalp-click",
+        "intro": "精准命中矮墙后只露出小半个头的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scalp-click-standard-480.webp",
+        "preview": "/assets/project-previews/scalp-click-standard.png"
+      },
+      {
+        "id": "headline-360-standard",
+        "name": "360度头线",
+        "mode": "headline-360",
+        "intro": "转身找到360°横移的目标并射击",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-360-standard-480.webp",
+        "preview": "/assets/project-previews/headline-360-standard.png"
+      },
+      {
+        "id": "headline-standard",
+        "name": "头线训练",
+        "mode": "headline",
+        "intro": "目标高度恒定，模拟人物左右快速移动",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/headline-standard-480.webp",
+        "preview": "/assets/project-previews/headline-standard.png"
+      },
+      {
+        "id": "track-standard",
+        "name": "人物跟枪",
+        "mode": "track",
+        "intro": "按住左键跟住左右急停的人形目标，头部双倍得分",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-standard-480.webp",
+        "preview": "/assets/project-previews/track-standard.png"
+      },
+      {
+        "id": "micro-adjust-standard",
+        "name": "微调训练",
+        "mode": "micro-adjust",
+        "intro": "场上总会存在三个左右横移的小球",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-standard-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-standard.png"
+      },
+      {
+        "id": "hold-standard",
+        "name": "架枪训练",
+        "mode": "hold",
+        "intro": "守住掩体边缘打横拉出来的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-standard-480.webp",
+        "preview": "/assets/project-previews/hold-standard.png"
+      },
+      {
+        "id": "precision-click-standard",
+        "name": "三目标（微调）",
+        "mode": "precision-click",
+        "intro": "打三个挨得很近的小目标。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-click-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-click-standard.webp"
+      },
+      {
+        "id": "precision-correct-standard",
+        "name": "反应单球（微调）",
+        "mode": "precision-correct",
+        "intro": "小目标随机出现后一枪打中。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-correct-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-correct-standard.webp"
+      },
+      {
+        "id": "scope-micro",
+        "name": "狙击微调",
+        "mode": "micro",
+        "intro": "开镜微调到附近的小目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-micro-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-micro.webp"
+      },
+      {
+        "id": "scope-flick",
+        "name": "狙击甩枪",
+        "mode": "reflex",
+        "intro": "开镜甩到随机出现的目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-flick.webp"
+      },
+      {
+        "id": "scope-quickscope",
+        "name": "瞬狙训练",
+        "mode": "hold",
+        "intro": "移动中开镜一枪打掉目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-quickscope-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-quickscope.webp"
+      },
+      {
+        "id": "scope-hold",
+        "name": "狙击架枪",
+        "mode": "hold",
+        "intro": "开镜守住掩体打横拉出来的目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold.webp"
+      }
+    ],
+    "PUBG": [
+      {
+        "id": "grid-flick-micro-standard",
+        "name": "定点拉枪（微调）",
+        "mode": "grid-flick-micro",
+        "intro": "小目标在固定位置刷新，重点训练微调能力",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-micro-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-micro-standard.png"
+      },
+      {
+        "id": "scalp-click-standard",
+        "name": "头皮颗秒",
+        "mode": "scalp-click",
+        "intro": "精准命中矮墙后只露出小半个头的机器人",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scalp-click-standard-480.webp",
+        "preview": "/assets/project-previews/scalp-click-standard.png"
+      },
+      {
+        "id": "track-standard",
+        "name": "人物跟枪",
+        "mode": "track",
+        "intro": "按住左键跟住左右急停的人形目标，头部双倍得分",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-standard-480.webp",
+        "preview": "/assets/project-previews/track-standard.png"
+      },
+      {
+        "id": "micro-adjust-standard",
+        "name": "微调训练",
+        "mode": "micro-adjust",
+        "intro": "场上总会存在三个左右横移的小球",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-adjust-standard-480.webp",
+        "preview": "/assets/project-previews/micro-adjust-standard.png"
+      },
+      {
+        "id": "hold-standard",
+        "name": "架枪训练",
+        "mode": "hold",
+        "intro": "守住掩体边缘打横拉出来的目标。",
+        "category": "架枪与拉枪",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/hold-standard-480.webp",
+        "preview": "/assets/project-previews/hold-standard.png"
+      },
+      {
+        "id": "precision-click-standard",
+        "name": "三目标（微调）",
+        "mode": "precision-click",
+        "intro": "打三个挨得很近的小目标。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-click-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-click-standard.webp"
+      },
+      {
+        "id": "precision-correct-standard",
+        "name": "反应单球（微调）",
+        "mode": "precision-correct",
+        "intro": "小目标随机出现后一枪打中。",
+        "category": "定位与反应",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-correct-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-correct-standard.webp"
+      },
+      {
+        "id": "scope-micro",
+        "name": "狙击微调",
+        "mode": "micro",
+        "intro": "开镜微调到附近的小目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-micro-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-micro.webp"
+      },
+      {
+        "id": "scope-flick",
+        "name": "狙击甩枪",
+        "mode": "reflex",
+        "intro": "开镜甩到随机出现的目标上。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-flick.webp"
+      },
+      {
+        "id": "scope-quickscope",
+        "name": "瞬狙训练",
+        "mode": "hold",
+        "intro": "移动中开镜一枪打掉目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-quickscope-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-quickscope.webp"
+      },
+      {
+        "id": "scope-hold",
+        "name": "狙击架枪",
+        "mode": "hold",
+        "intro": "开镜守住掩体打横拉出来的目标。",
+        "category": "开镜测试",
+        "games": [
+          "无畏契约",
+          "CS2",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "开镜",
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/scope-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/scope-hold.webp"
+      },
+      {
+        "id": "lab-needle-long",
+        "name": "精准跟枪",
+        "mode": "lab-needle-long",
+        "intro": "跟住远处横移的细柱，持续命中把它打碎。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-needle-long-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-needle-long.webp"
+      },
+      {
+        "id": "lab-far-sway",
+        "name": "中距变向",
+        "mode": "lab-far-sway",
+        "intro": "跟住远处快速往返的高柱，持续命中把它打碎。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-far-sway-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-far-sway.webp"
+      }
+    ],
+    "APEX": [
+      {
+        "id": "omni-track-standard",
+        "name": "全向跟枪",
+        "mode": "omni-track",
+        "intro": "跟住向各个方向移动的小球",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/omni-track-standard-480.webp",
+        "preview": "/assets/project-previews/omni-track-standard.png"
+      },
+      {
+        "id": "falling-track-standard",
+        "name": "下坠跟枪",
+        "mode": "falling-track",
+        "intro": "跟住沿抛物线起落的小球",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/falling-track-standard-480.webp",
+        "preview": "/assets/project-previews/falling-track-standard.png"
+      },
+      {
+        "id": "track-standard",
+        "name": "人物跟枪",
+        "mode": "track",
+        "intro": "按住左键跟住左右急停的人形目标，头部双倍得分",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2",
+          "三角洲行动",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/track-standard-480.webp",
+        "preview": "/assets/project-previews/track-standard.png"
+      },
+      {
+        "id": "fast-strafe-standard",
+        "name": "疾变跟枪",
+        "mode": "fast-strafe",
+        "intro": "跟住在楼梯上下快速变向的机器人。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/fast-strafe-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/fast-strafe-standard.webp"
+      },
+      {
+        "id": "octane-track-standard",
+        "name": "动力跟枪",
+        "mode": "octane-track",
+        "intro": "跟住贴身绕圈连跳的目标。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/octane-track-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/octane-track-standard.webp"
+      },
+      {
+        "id": "apex-armor-swap",
+        "name": "APEX 换甲训练",
+        "mode": "track",
+        "intro": "击倒机器人后开箱换甲。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "身法"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-armor-swap-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-armor-swap.webp"
+      },
+      {
+        "id": "apex-recoil",
+        "name": "APEX 压枪训练",
+        "mode": "track",
+        "intro": "选一把枪对墙连射压住后坐力。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-recoil-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-recoil.webp"
+      },
+      {
+        "id": "apex-zipline",
+        "name": "绳索跟枪",
+        "mode": "track",
+        "intro": "跟住沿绳索滑行的目标。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-zipline-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-zipline.webp"
+      },
+      {
+        "id": "apex-close",
+        "name": "近身跟枪",
+        "mode": "track",
+        "intro": "用 R-99 打倒贴身绕圈的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-close-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-close.webp"
+      },
+      {
+        "id": "apex-shotgun-close",
+        "name": "霰弹近战",
+        "mode": "track",
+        "intro": "用 EVA-8 打倒前方近处站着的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "反应"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-shotgun-close-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-shotgun-close.webp"
+      },
+      {
+        "id": "apex-shotgun-flick",
+        "name": "近战甩枪",
+        "mode": "track",
+        "intro": "用和平捍卫者打倒前方近处横移的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-shotgun-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-shotgun-flick.webp"
+      },
+      {
+        "id": "apex-platform-hold",
+        "name": "APEX 架枪训练",
+        "mode": "track",
+        "intro": "站在平台上，打倒对面平台上横穿的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-platform-hold-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-platform-hold.webp"
+      },
+      {
+        "id": "lab-tight-strafe",
+        "name": "近身变向",
+        "mode": "lab-tight-strafe",
+        "intro": "跟住近处小幅急变的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-tight-strafe-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-tight-strafe.webp"
+      },
+      {
+        "id": "apex-skydive-track",
+        "name": "空摘训练",
+        "mode": "track",
+        "intro": "打倒坐跳伞塔升空、跳伞滑翔的机器人。",
+        "category": "APEX 专项",
+        "games": [
+          "APEX"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/apex-skydive-track-480.webp",
+        "preview": "/assets/mstop/project-previews/apex-skydive-track.webp"
+      },
+      {
+        "id": "lab-needle-long",
+        "name": "精准跟枪",
+        "mode": "lab-needle-long",
+        "intro": "跟住远处横移的细柱，持续命中把它打碎。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-needle-long-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-needle-long.webp"
+      },
+      {
+        "id": "lab-close-strafe",
+        "name": "近身长摆",
+        "mode": "lab-close-strafe",
+        "intro": "跟住贴身大幅横摆的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-close-strafe-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-close-strafe.webp"
+      },
+      {
+        "id": "lab-far-sway",
+        "name": "中距变向",
+        "mode": "lab-far-sway",
+        "intro": "跟住远处快速往返的高柱，持续命中把它打碎。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "PUBG"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-far-sway-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-far-sway.webp"
+      },
+      {
+        "id": "lab-regen-cluster",
+        "name": "精准连续跟枪",
+        "mode": "lab-regen-cluster",
+        "intro": "持续命中击碎小球，停火太久血会恢复。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-regen-cluster-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-regen-cluster.webp"
+      },
+      {
+        "id": "lab-switch-hunt",
+        "name": "转火歼灭",
+        "mode": "lab-switch-hunt",
+        "intro": "依次击杀前方走动的人形。",
+        "category": "持续跟枪",
+        "games": [
+          "APEX",
+          "守望先锋2"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-switch-hunt-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-switch-hunt.webp"
+      }
+    ],
+    "FPS通用": [
+      {
+        "id": "grid-flick-standard",
+        "name": "定点拉枪",
+        "mode": "grid-flick",
+        "intro": "经典项目，在九宫格顶点之间快速射击三个目标",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-flick-standard-480.webp",
+        "preview": "/assets/project-previews/grid-flick-standard.png"
+      },
+      {
+        "id": "four-standard",
+        "name": "四目标",
+        "mode": "four",
+        "intro": "四个目标随机位置刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/four-standard-480.webp",
+        "preview": "/assets/project-previews/four-standard.png"
+      },
+      {
+        "id": "four-dynamic-standard",
+        "name": "四目标（动态）",
+        "mode": "four-dynamic",
+        "intro": "四个目标随机位置刷新，并小幅运动",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/four-dynamic-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/four-dynamic-standard.webp"
+      },
+      {
+        "id": "cover-burst-standard",
+        "name": "掩体四散",
+        "mode": "cover-burst",
+        "intro": "打掉从十二边形掩体后四散飞出的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/cover-burst-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/cover-burst-standard.webp"
+      },
+      {
+        "id": "three-standard",
+        "name": "三目标",
+        "mode": "three",
+        "intro": "三个小目标随机位置刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/three-standard-480.webp",
+        "preview": "/assets/project-previews/three-standard.png"
+      },
+      {
+        "id": "micro-standard",
+        "name": "单球连击",
+        "mode": "micro",
+        "intro": "场上只会出现一个小球，消灭后立刻刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/micro-standard-480.webp",
+        "preview": "/assets/project-previews/micro-standard.png"
+      },
+      {
+        "id": "reflex-standard",
+        "name": "反应单球",
+        "mode": "reflex",
+        "intro": "场上只会出现一个小球，消灭后随机刷新",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/reflex-standard-480.webp",
+        "preview": "/assets/project-previews/reflex-standard.png"
+      },
+      {
+        "id": "wall-two-standard",
+        "name": "双目标定位",
+        "mode": "wall-two",
+        "intro": "在两个小球之间来回定位。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/wall-two-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/wall-two-standard.webp"
+      },
+      {
+        "id": "wall-six-standard",
+        "name": "六目标",
+        "mode": "wall-six",
+        "intro": "依次打掉墙上的六个小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/wall-six-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/wall-six-standard.webp"
+      },
+      {
+        "id": "wall-six-dynamic-standard",
+        "name": "六目标（动态）",
+        "mode": "wall-six-dynamic",
+        "intro": "依次打掉六个不规则晃动的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "微调",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/wall-six-dynamic-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/wall-six-dynamic-standard.webp"
+      },
+      {
+        "id": "fixed-return-standard",
+        "name": "定点往返",
+        "mode": "fixed-return",
+        "intro": "目标在中心和随机位置之间交替出现。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/fixed-return-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/fixed-return-standard.webp"
+      },
+      {
+        "id": "target-switch-standard",
+        "name": "转火训练",
+        "mode": "target-switch",
+        "intro": "打倒一个目标后马上换下一个。",
+        "category": "持续跟枪",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/target-switch-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/target-switch-standard.webp"
+      },
+      {
+        "id": "precision-track-standard",
+        "name": "微调跟枪",
+        "mode": "precision-track",
+        "intro": "按住左键跟住快速变向的小目标。",
+        "category": "持续跟枪",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "跟枪",
+          "微调"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/precision-track-standard-480.webp",
+        "preview": "/assets/mstop/project-previews/precision-track-standard.webp"
+      },
+      {
+        "id": "grid",
+        "name": "数字专注",
+        "mode": "grid",
+        "intro": "从 00 到 99 按顺序打数字格。",
+        "category": "注意力",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/grid-480.webp",
+        "preview": "/assets/mstop/project-previews/grid.webp"
+      },
+      {
+        "id": "lab-burst-flick",
+        "name": "散射定位",
+        "mode": "lab-burst-flick",
+        "intro": "打中小球后看清方向，第二枪击碎。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "反应",
+          "定位"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-burst-flick-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-burst-flick.webp"
+      },
+      {
+        "id": "lab-skeet-arc",
+        "name": "抛靶点射",
+        "mode": "lab-skeet-arc",
+        "intro": "打掉靶窗里抛出的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-skeet-arc-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-skeet-arc.webp"
+      },
+      {
+        "id": "lab-bounce-half",
+        "name": "弹跳定位",
+        "mode": "lab-bounce-half",
+        "intro": "打掉前方半圈内横移弹跳的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-bounce-half-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-bounce-half.webp"
+      },
+      {
+        "id": "lab-wall-skeet",
+        "name": "对向抛靶",
+        "mode": "lab-wall-skeet",
+        "intro": "打掉从墙后飞过开口的小球。",
+        "category": "定位与反应",
+        "games": [
+          "FPS通用"
+        ],
+        "duration": 30,
+        "tags": [
+          "定位",
+          "动态"
+        ],
+        "cover": "/assets/mstop/project-covers/bare/lab-wall-skeet-480.webp",
+        "preview": "/assets/mstop/project-previews/lab-wall-skeet.webp"
+      }
+    ]
+  }
+}

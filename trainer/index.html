@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>瞄准实验室 · 训练</title>  <script>// 禁用 beforeunload 离开确认弹窗
+window.addEventListener('beforeunload', function(e){ e.stopImmediatePropagation(); }, true);
+(function(){ const orig = EventTarget.prototype.addEventListener; EventTarget.prototype.addEventListener = function(type, fn, opts){ if(String(type).toLowerCase()==='beforeunload') return; return orig.call(this, type, fn, opts); }; })();
+// 通知父窗口重新全屏（点击"继续训练/开始"等恢复按钮时）
+document.addEventListener('click', function(e){
+  var t = e.target.closest('button');
+  if(t && /继续|开始|恢复|返回训练|再来|继续训练|继续练习/.test(t.textContent||'')){
+    try{ window.parent.postMessage('aimlab-refullscreen', '*'); }catch(err){}
+  }
+  // 退出训练按钮 → 通知父窗口关闭
+  if(t && /退出训练|退出|关闭|返回首页|退出实验室/.test(t.textContent||'')){
+    try{ window.parent.postMessage('aimlab-close', '*'); }catch(err){}
+  }
+}, true);
+// 监听自身全屏状态，退出时也通知父窗口
+document.addEventListener('fullscreenchange', function(){
+  if(!document.fullscreenElement){ try{ window.parent.postMessage('aimlab-refullscreen', '*'); }catch(err){} }
+});
+// 灵敏度同步：读 URL 的 game/sensitivity/dpi，写入 localStorage 基准值
+(function(){
+  var p = new URLSearchParams(location.search);
+  var game = p.get('game');
+  var sens = parseFloat(p.get('sensitivity'));
+  if(game && !isNaN(sens) && sens > 0){
+    var yaw = { 'valorant':0.07, 'cs2':0.022, 'overwatch-2':0.0066, 'apex':0.022, 'pubg':0.05, 'delta-force':0.01 }[game];
+    if(yaw){
+      var base = sens * (yaw / 0.07);
+      var write = function(){
+        try{ localStorage.setItem('mslab-sensitivity-v1', String(base)); }catch(e){}
+        try{ localStorage.setItem('mslab-sensitivity-game-v1', game); }catch(e){}
+      };
+      write();
+      // trainer 初始化会用默认值覆盖，延迟再次写入确保生效
+      setTimeout(write, 800);
+      setTimeout(write, 2000);
+    }
+  }
+})();
+</script><script type="module" crossorigin src="/trainer/assets/trainer-X-LYTXTv.js"></script>
+  <link rel="modulepreload" crossorigin href="/trainer/assets/rolldown-runtime-tcWNtVWY.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/site-origin-Bx_WlI4S.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/react-vendor-Cs_-1jMv.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/focus-quiet-BPDC3Ssr.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/three.module-DHffwg_D.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/weaponThemeLighting-CvUrw8U0.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/packedModels-Vx5UFfjR.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/Octree-BsKgnIY1.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/mslabDisplayPipeline-KNTgZ6WJ.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/account-access-CFnGVRih.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/timing-Gu2IjxNq.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/apexWeapons-CIep4UgF.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/audioSettings-gczqdTjb.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/isoDuelTraining-CBTK0jr4.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/quickscope-CRl4upEW.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/projectPreviewSimulation-18xaMCdn.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/runtime-config-BdmaIsEj.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/theme-6YDgDP5s.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/compileForRenderTarget-DBG2ITf0.js">
+  <link rel="modulepreload" crossorigin href="/trainer/assets/viewmodelProjection-CEAtQLre.js">
+  <link rel="stylesheet" crossorigin href="/trainer/assets/focus-quiet-q3yhuhPB.css">
+  <link rel="stylesheet" crossorigin href="/trainer/assets/trainer--p6442qQ.css">
+</head><body><div id="root"></div></body></html>
